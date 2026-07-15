@@ -1,0 +1,30 @@
+/* pages/bottom_menu/bottom_menu.wxss */
+.bottomrow {
+  display: flex;
+  flex-direction: row;
+  background-color: rgba(224, 130, 130, 1);
+  width: 100vw;
+  height: 12vh;
+  bottom: 0rpx;
+  position: fixed;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottomtab {
+  display: flex;
+  flex-direction: column;
+  width: 25vw;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottomtext {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 1);
+}
+
+.bottomimage {
+  width: 12vw;
+  height: 12vw;
+}

@@ -1,0 +1,17 @@
+{
+    "pages": [
+      "pages/logs/logs",
+      "pages/index/index",  
+      "pages/bottom_menu/bottom_menu"
+        
+        
+    ],
+    "window": {
+        "backgroundTextStyle": "light",
+        "navigationBarBackgroundColor": "#fff",
+        "navigationBarTitleText": "网联瑰宝",
+        "navigationBarTextStyle": "black"
+    },
+    "style": "v2",
+    "sitemapLocation": "sitemap.json"
+}

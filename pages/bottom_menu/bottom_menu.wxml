@@ -1,0 +1,19 @@
+<!--pages/bottom_menu/bottom_menu.wxml-->
+<view class="bottomrow">
+  <view class="bottomtab">
+    <image class="bottomimage" src="https://img.js.design/assets/img/62c68f88798091220dfc7ba2.png"></image>
+    <text class="bottomtext">首页</text>
+  </view>
+  <view class="bottomtab">
+    <image class="bottomimage" src="https://img.js.design/assets/img/62c3aecf92844353126215e6.png"></image>
+    <text class="bottomtext">独家</text>
+  </view>
+  <view class="bottomtab">
+    <image class="bottomimage" src="https://img.js.design/assets/img/62c690af79809163c3fcaea5.png"></image>
+    <text class="bottomtext">文创</text>
+  </view>
+  <view class="bottomtab">
+    <image class="bottomimage" src="https://img.js.design/assets/img/62c6818b7980917cc2f9eb11.png"></image>
+    <text class="bottomtext">我的</text>
+  </view>
+</view>

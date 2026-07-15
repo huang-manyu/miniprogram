@@ -1,0 +1,25 @@
+/* pages/logs/logs.wxss */
+.a{
+  font-family: 'Courier New', Courier, monospace;
+}
+.b{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.c{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.d{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.e{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.f{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.g{
+  font-family: cursive;
+}
+.h{
+  font-family: serif;
+}

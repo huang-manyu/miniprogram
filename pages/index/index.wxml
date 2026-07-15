@@ -1,0 +1,23 @@
+<!--index.wxml-->
+<view class="indexhead">
+  <image class="indeximage" src="images/smallimage.svg" style="opacity: {{0.7}};"></image>
+  <view class="indexcontainer">
+    <view class="indexsmallcontainer">
+      <image class="indexsmallimage" src="https://img.js.design/assets/img/62c6818b7980917cc2f9eb11.png"></image>
+      <text class="imagesmalltext">我的</text>
+    </view>
+    <view class="indexsmallcontainer">
+      <image class="indexsmallimage" src="https://img.js.design/assets/img/62c6818b7980917cc2f9eb11.png"></image>
+      <text class="imagesmalltext">我的</text>
+    </view>
+    <view class="indexsmallcontainer">
+      <image class="indexsmallimage" src="https://img.js.design/assets/img/62c6818b7980917cc2f9eb11.png"></image>
+      <text class="imagesmalltext">我的</text>
+    </view>
+    <view class="indexsmallcontainer">
+      <image class="indexsmallimage" src="https://img.js.design/assets/img/62c6818b7980917cc2f9eb11.png"></image>
+      <text class="imagesmalltext">我的</text>
+    </view>
+    
+  </view>
+</view>

@@ -1,0 +1,45 @@
+/**index.wxss**/
+.imagehead {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.indeximage {
+  width: 100vw;
+
+}
+
+.indexcontainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 88vw;
+  height: 10vh;
+  margin-left: 6vw;
+  background-color: rgba(247, 228, 223, 1);
+  position: absolute;
+  top: 26vh;
+  border-radius: 20px, 20px, 3px, 3px;
+
+}
+
+.indexsmallcontainer {
+  display: flex;
+  flex-direction: column;
+  width: 22vw;
+  align-items: center;
+  justify-content: center;
+}
+
+.indexsmallimage {
+  width: 8vw;
+  height: 8vw;
+
+}
+
+.imagesmalltext {
+  color: rgba(84, 74, 76, 1);
+  font-size: 13px;
+  font-weight: 700;
+}
